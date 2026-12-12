@@ -10,7 +10,6 @@ export const PROFILE = {
   clearanceLevel: 'LEVEL-4 CLEARANCE',
   location:       'Delhi',            // ← YOUR CITY
   email:          'nikunj.miglani1210@gmail.com',   // ← YOUR EMAIL
-  dob:            '12/24/1999',
   status:         'ACTIVE',
   yearsActive:    '4+ YEARS',
   bio: `Embedded operative in the backend command center — Java, Spring Boot, microservices, SQL platforms, cloud-native architecture, and distributed system design. Proven ability to convert complex business requirements into scalable, resilient, and production-grade solutions with strong emphasis on performance tuning, clean architecture, and system reliability. 
@@ -178,17 +177,17 @@ export const EXPERIENCE = [
     year:     '2018',
     isCurrent: false,
     location: 'Delhi',
-    description: 'B.Tech in Computer Science. CGPA: 9.1/10.',
+    description: 'B.Tech in Information Technology. CGPA: 9.1/10.',
     projects: [
       {
-        name:   'Park-King - Major Project',  
-        tech:   ['React', 'Java', 'Springboot'],
-        desc:   'A smart parking management platform that streamlines slot discovery, reservations, and access control through a scalable backend and an intuitive user experience.',
+        name:   'Park-King - Major Project',
+        tech:   ['React', 'Java', 'Spring-Boot'],
+        desc:   'A smart parking management platform that streamlines slot discovery, reservations, and access control through a scalable backend and an intuitive user experience. Since rebuilt from scratch as SpotOn (see Mission Dossiers).',
       },
       {
         name:   'SortNSeek - Minor Project',
-        tech:   ['React', 'HTML', 'CSS', 'Java-Script'],
-        desc:   'An interactive learning tool that brings sorting and pathfinding algorithms to life through real-time animations, making complex data structures and algorithmic concepts easier to understand.',
+        tech:   ['React', 'HTML', 'CSS', 'JavaScript'],
+        desc:   'An interactive learning tool that brings sorting and pathfinding algorithms to life through real-time animations, making complex data structures and algorithmic concepts easier to understand. Since rebuilt as two separate apps, Sorting Battleground and Honeycomb Maze (see Mission Dossiers).',
       },
     ],
   },

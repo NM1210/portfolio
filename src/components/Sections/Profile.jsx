@@ -18,7 +18,6 @@ const INFO_ROWS = [
   { key: 'STATUS', value: PROFILE.status },
   { key: 'LOCATION', value: PROFILE.location },
   { key: 'EMAIL', value: PROFILE.email },
-  { key: 'DATE OF BIRTH', value: PROFILE.dob },
   { key: 'ACTIVE FOR', value: PROFILE.yearsActive },
 ];
 
