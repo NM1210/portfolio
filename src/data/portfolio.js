@@ -79,7 +79,7 @@ A centralized control panel handles start, pause, resume, and randomize actions 
 The structure is designed for easy expansion, maintainability, and polished interactive UI behavior.`,
     previewType: 'live', // the deployed site itself (see LivePreview)
     preview:  '/sort.png', // path to preview image
-    liveUrl:  'https://sorting-battleground.vercel.app/',
+    liveUrl:  'https://sorting.nikunjmiglani.dev/',
     repoUrl:  'https://github.com/NM1210/sorting-battleground',
     icon:     '🗂️',
   },
@@ -97,7 +97,7 @@ Dynamic path recomputation with immediate visual feedback to make every traversa
 A polished, performance-driven experience that blends algorithms, data structures, and intuitive interaction.`,
     previewType: 'live', // the deployed site itself (see LivePreview)
     preview:  '/hex.png',
-    liveUrl:  'https://honeycomb-maze.vercel.app/',
+    liveUrl:  'https://maze.nikunjmiglani.dev/',
     repoUrl:  'https://github.com/NM1210/honeycomb-maze',
     icon:     '📡',
   },
