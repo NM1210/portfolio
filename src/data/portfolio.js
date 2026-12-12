@@ -1,0 +1,259 @@
+// ═══════════════════════════════════════════════
+// NIKUNJ MIGLANI — OPERATIVE DATA
+// Replace placeholder values with your real data
+// ═══════════════════════════════════════════════
+
+export const PROFILE = {
+  codename:       'NM1210',
+  name:           'Nikunj Miglani',           // ← YOUR NAME
+  designation:    'Software Development Engineer',   // ← YOUR TITLE
+  clearanceLevel: 'LEVEL-4 CLEARANCE',
+  location:       'Delhi',            // ← YOUR CITY
+  email:          'nikunj.miglani1210@gmail.com',   // ← YOUR EMAIL
+  dob:            '12/24/1999',
+  status:         'ACTIVE',
+  yearsActive:    '4+ YEARS',
+  bio: `Embedded operative in the backend command center — Java, Spring Boot, microservices, SQL platforms, cloud-native architecture, and distributed system design. Proven ability to convert complex business requirements into scalable, resilient, and production-grade solutions with strong emphasis on performance tuning, clean architecture, and system reliability. 
+Currently deployed at MagicEdTech, contributing to enterprise backend engineering, service orchestration, and mission-critical delivery across the stack with a focus on observability, maintainability, and high-velocity execution.`,
+  // Path to your photo — place in public/ folder
+  // photo: '/glitch.png',
+  // photo: '/green.jpeg',
+  // photo: '/yellow.png',
+  photo: '/photo.jpg', // e.g. '/photo.jpg'
+  // Social links (used in External section)
+  github:   'NM1210',     // ← YOUR GITHUB
+  linkedin: 'nikunj-miglani-4591091b1',   // ← YOUR LINKEDIN
+  leetcode: 'user7678rG',   // ← YOUR LEETCODE
+};
+
+export const SKILLS = [
+  {
+    category: 'OPERATIONS — BACKEND',
+    skills: [
+      { name: 'JAVA',      level: 85 },
+      { name: 'Springboot',      level: 80 },
+      { name: 'SQL',   level: 82 },
+      { name: 'REST',      level: 81 },
+    ],
+  },
+  {
+    category: 'TRADECRAFT',
+    skills: [
+      { name: 'System Design',      level: 70 },
+      { name: 'REST / GraphQL',     level: 82 },
+      { name: 'Data Structures',    level: 75 },
+      { name: 'Problem Solving',    level: 80 },
+    ],
+  },
+    {
+    category: 'INFRASTRUCTURE',
+    skills: [
+      { name: 'Docker',       level: 65 },
+      { name: 'AWS',          level: 60 },
+      { name: 'Git / GitHub', level: 90 },
+      { name: 'Linux / CLI',  level: 78 },
+    ],
+  },
+  {
+    category: 'COMBAT — FRONTEND',
+    skills: [
+      { name: 'React.js',     level: 30 },
+      { name: 'HTML',   level: 75 },
+      { name: 'CSS', level: 50 },
+      { name: 'JavaScript',      level: 40 },
+    ],
+  },
+];
+
+export const PROJECTS = [
+  {
+    id: 'proj-001',
+    codename: 'OPERATION SANITIZE',
+    name:     'Sorting Battleground',
+    tech:     ['React', 'HTML', 'CSS', 'JavaScript'],
+    status:   'COMPLETE',
+    classification: 'PUBLIC',
+    description: `This is a dual sorting algorithm visualizer built with React and a modular, scalable codebase.
+It supports two independently configurable sorting lanes with algorithm selection, direction toggles, size control, and speed control.
+The sorting process is animated in real time with visual feedback for comparisons, swaps, overwrites, and completion.
+A centralized control panel handles start, pause, resume, and randomize actions smoothly.
+The structure is designed for easy expansion, maintainability, and polished interactive UI behavior.`,
+    previewType: 'image', // 'image' | 'gif' | 'video' | null
+    preview:  '/sort.png', // path to preview image
+    liveUrl:  'http://localhost:3000/',
+    repoUrl:  'http://localhost:3000/',
+    icon:     '🗂️',
+  },
+  {
+    id: 'proj-002',
+    codename: 'OPERATION HEX',
+    name:     'Honeycomb Maze',
+    tech:     ['React', 'HTML', 'CSS', 'JavaScript'],
+    status:   'COMPLETE',
+    classification: 'PUBLIC',
+    description: `Interactive hex-grid pathfinding visualizer with real-time board editing and responsive rendering.
+Multiple traversal modes including BFS, DFS, Dijkstra, A*, and advanced swarm-based searches for direct algorithm comparison.
+Draggable start and end nodes, live wall painting, and portal mechanics for richer routing scenarios.
+Dynamic path recomputation with immediate visual feedback to make every traversal decision easy to follow.
+A polished, performance-driven experience that blends algorithms, data structures, and intuitive interaction.`,
+    previewType: 'image',
+    preview:  '/hex.png',
+    liveUrl:  'http://localhost:3000/',
+    repoUrl:  'http://localhost:3000/',
+    icon:     '📡',
+  },
+  {
+    id: 'proj-003',
+    codename: 'OPERATION SECURE',
+    name:     'SpotOn',
+    tech:     ['JAVA', 'Spring-Boot', 'PostgreSQL', 'React.js'],
+    status:   'ACTIVE',
+    classification: 'RESTRICTED',
+    description: `Secure the nearest parking spot in seconds with a platform built for speed, precision, and reliability.
+Discover, reserve, and navigate seamlessly with real-time availability and an intuitive location-based experience.
+List unused spaces effortlessly and turn them into value with complete control and visibility.
+Designed with a scalable architecture and performance-first approach, it delivers a smooth and dependable user journey.`,
+    previewType: 'image',
+    preview:  '/park.png',
+    liveUrl:  'http://localhost:3000/',
+    repoUrl:  'http://localhost:3000/',
+    icon:     '⚙️',
+  },
+  // Add more projects here
+];
+
+export const EXPERIENCE = [
+  {
+    id: 'exp-001',
+    type:     'JOB',
+    org:      'MAGIC EDTECH',       // ← YOUR CURRENT COMPANY
+    role:     'Sr. Software Engineer',
+    period:   '2022 — PRESENT',
+    year:     '2022',
+    isCurrent: true,
+    location: 'Noida',
+    description: 'Full-stack development of customer-facing products and interna tools.',
+    projects: [
+      {
+        name:   'EzSuite',
+        tech:   ['React', 'Java', 'Spring-Boot', 'AWS'],
+        desc:   'EzSuite is a unified assessment authoring and proctoring platform with role-based access, QTI and LTI-based LMS integration, adaptive test delivery, AI-powered course creation, and intelligent analysis to predict users’ strong and weak areas, with rich media and coding/simulation support.',
+      },
+      {
+        name:   'Lockdown Experts',
+        tech:   ['React', 'Java', 'Spring-Boot', 'AWS', 'MQTT'],
+        desc:   'Lockdown Experts is a distributed safety and incident-response platform featuring an on-premise building control app and a centralized monitoring dashboard, enabling real-time MQTT-driven coordination with IoT devices, camera-feed processing, authority alerts, and AI-powered threat detection.',
+      },
+    ],
+  },
+  {
+    id: 'exp-002',
+    type:     'INTERNSHIP',
+    org:      'NEWGEN',          // ← YOUR INTERNSHIP
+    role:     'Software Engineer Trainee',
+    period:   'Feb 2022 — July 2022',
+    year:     '2022',
+    isCurrent: false,
+    location: 'Remote/Noida',
+    description: 'Full-stack development for SaaS product.',
+    projects: [
+      {
+        name:   'Idemtity Management Application',
+        tech:   ['Angular', 'Java', 'Springboot', 'Spring-Security', 'JWT', 'Redis'],
+        desc:   'An identity management application with streamlined user onboarding, role-based access control, Java Spring Security with JWT authentication, Redis-backed caching, an Angular frontend, and a PostgreSQL database.',
+      },
+    ],
+  },
+  {
+    id: 'exp-003',
+    type:     'EDUCATION',
+    org:      'B.TECH — GGSIPU',  // ← YOUR COLLEGE
+    role:     'Information Technology Engineering',
+    period:   '2018 — 2022',
+    year:     '2018',
+    isCurrent: false,
+    location: 'Delhi',
+    description: 'B.Tech in Computer Science. CGPA: 9.1/10.',
+    projects: [
+      {
+        name:   'Park-King - Major Project',  
+        tech:   ['React', 'Java', 'Springboot'],
+        desc:   'A smart parking management platform that streamlines slot discovery, reservations, and access control through a scalable backend and an intuitive user experience.',
+      },
+      {
+        name:   'SortNSeek - Minor Project',
+        tech:   ['React', 'HTML', 'CSS', 'Java-Script'],
+        desc:   'An interactive learning tool that brings sorting and pathfinding algorithms to life through real-time animations, making complex data structures and algorithmic concepts easier to understand.',
+      },
+    ],
+  },
+  {
+    id: 'exp-004',
+    type:     'EDUCATION',
+    org:      'XII — RAMJAS SCHOOL',    // ← YOUR SCHOOL
+    role:     'Science (PCM + CS)',
+    period:   '2017 — 2018',
+    year:     '2017',
+    isCurrent: false,
+    location: 'India',
+    description: 'Class XII — 90%. First exposure to programming in C++.',
+    projects: [{
+        name:   'Clap Switch',
+        tech:   ['555 Timer IC', 'Diodes', 'PCB', 'Circuit', 'Sensors'],
+        desc:   'A switch that turns of and LED by listening to the sound of a clap.',
+      },
+    ],
+  },
+];
+
+export const CERTIFICATIONS = [
+  {
+    id:           'cert-001',
+    name:         'System Design',
+    issuer:       'Interview Ready',
+    date:         'SEP 2025',
+    credentialId: null,
+    pdf:          '/certs/system_design.pdf',   // place PDF in public/certs/
+    icon:         '☁️',
+    description:  'A practical course covering scalable architecture, distributed systems, and real-world design patterns for building reliable high-performance applications.',
+    verifyUrl:    null,
+  },
+  {
+    id:           'cert-002',
+    name:         'Delta (Full Stack Web Development)',
+    issuer:       'Apna College',
+    date:         'FEB 2026',
+    credentialId: null,
+    pdf:          '/certs/bootcamp.pdf',  // place PDF in public/certs/
+    icon:         '⚛️',
+    description:  'Comprehensive full-stack web development curriculum covering HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB with hands-on project work.',
+    verifyUrl:    null,
+  },
+];
+
+export const EXTERNAL_LINKS = [
+  {
+    id:       'ext-github',
+    name:     'GITHUB',
+    subtitle: 'CODE REPOSITORY',
+    icon:     '🐙',
+    type:     'github',
+    url:      `https://github.com/${PROFILE.github}`,
+  },
+  {
+    id:       'ext-linkedin',
+    name:     'LINKEDIN',
+    subtitle: 'PROFESSIONAL NETWORK',
+    icon:     '🔗',
+    type:     'linkedin',
+    url:      `https://linkedin.com/in/${PROFILE.linkedin}`,
+  },
+  {
+    id:       'ext-leetcode',
+    name:     'LEETCODE',
+    subtitle: 'ALGORITHM TRAINING',
+    icon:     '💡',
+    type:     'leetcode',
+    url:      `https://leetcode.com/${PROFILE.leetcode}`,
+  },
+];
