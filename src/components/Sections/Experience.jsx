@@ -34,8 +34,13 @@ function OrgProjects({ projects }) {
 }
 
 export default function Experience() {
-  const [openNode, setOpenNode] = useState(null);
-  const toggle = (id) => setOpenNode(prev => prev === id ? null : id);
+  // Each card opens and closes on its own, so several can be open at once.
+  const [openNodes, setOpenNodes] = useState(() => new Set());
+  const toggle = (id) => setOpenNodes(prev => {
+    const next = new Set(prev);
+    if (next.has(id)) next.delete(id); else next.add(id);
+    return next;
+  });
 
   return (
     <div className="section-fade-in">
@@ -51,7 +56,7 @@ export default function Experience() {
 
         {EXPERIENCE.map((exp, idx) => {
           const isLeft = idx % 2 === 0; // alternates: left, right, left…
-          const isOpen = openNode === exp.id;
+          const isOpen = openNodes.has(exp.id);
 
           return (
             <div

@@ -1,6 +1,42 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { PROJECTS } from '../../data/portfolio';
 import { SectionHeader, TechTag, StatusBadge } from '../UI';
+
+// ── Live preview ──────────────────────────────────────────────
+// The deployed site, rendered at a desktop size and scaled down to fit the panel, so it looks
+// like the real thing rather than a cramped mobile layout. It stays interactive.
+const LIVE_WIDTH = 1440;
+const LIVE_HEIGHT = 900;
+
+function LivePreview({ url, title }) {
+  const boxRef = useRef(null);
+  const [scale, setScale] = useState(0);
+
+  useEffect(() => {
+    const box = boxRef.current;
+    if (!box) return undefined;
+    const fit = () => setScale(Math.min(box.clientWidth / LIVE_WIDTH, box.clientHeight / LIVE_HEIGHT));
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(box);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <div ref={boxRef} className="proj-live-box">
+      {scale > 0 && (
+        <iframe
+          src={url}
+          title={`Live preview of ${title}`}
+          className="proj-live-frame"
+          loading="lazy"
+          sandbox="allow-scripts allow-same-origin"
+          style={{ width: LIVE_WIDTH, height: LIVE_HEIGHT, transform: `translate(-50%, -50%) scale(${scale})` }}
+        />
+      )}
+    </div>
+  );
+}
 
 // ── Preview panel ─────────────────────────────────────────────
 function ProjectPreview({ project }) {
@@ -20,7 +56,9 @@ function ProjectPreview({ project }) {
       </div>
 
       <div className="proj-preview-media">
-        {project.preview ? (
+        {project.previewType === 'live' && project.liveUrl ? (
+          <LivePreview key={project.liveUrl} url={project.liveUrl} title={project.name} />
+        ) : project.preview ? (
           project.previewType === 'video' ? (
             <video src={project.preview} controls className="proj-preview-img" />
           ) : (

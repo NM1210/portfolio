@@ -78,10 +78,10 @@ It supports two independently configurable sorting lanes with algorithm selectio
 The sorting process is animated in real time with visual feedback for comparisons, swaps, overwrites, and completion.
 A centralized control panel handles start, pause, resume, and randomize actions smoothly.
 The structure is designed for easy expansion, maintainability, and polished interactive UI behavior.`,
-    previewType: 'image', // 'image' | 'gif' | 'video' | null
+    previewType: 'live', // the deployed site itself (see LivePreview)
     preview:  '/sort.png', // path to preview image
-    liveUrl:  'http://localhost:3000/',
-    repoUrl:  'http://localhost:3000/',
+    liveUrl:  'https://sorting-battleground.vercel.app/',
+    repoUrl:  'https://github.com/NM1210/sorting-battleground',
     icon:     '🗂️',
   },
   {
@@ -96,10 +96,10 @@ Multiple traversal modes including BFS, DFS, Dijkstra, A*, and advanced swarm-ba
 Draggable start and end nodes, live wall painting, and portal mechanics for richer routing scenarios.
 Dynamic path recomputation with immediate visual feedback to make every traversal decision easy to follow.
 A polished, performance-driven experience that blends algorithms, data structures, and intuitive interaction.`,
-    previewType: 'image',
+    previewType: 'live', // the deployed site itself (see LivePreview)
     preview:  '/hex.png',
-    liveUrl:  'http://localhost:3000/',
-    repoUrl:  'http://localhost:3000/',
+    liveUrl:  'https://honeycomb-maze.vercel.app/',
+    repoUrl:  'https://github.com/NM1210/honeycomb-maze',
     icon:     '📡',
   },
   {
@@ -115,8 +115,8 @@ List unused spaces effortlessly and turn them into value with complete control a
 Designed with a scalable architecture and performance-first approach, it delivers a smooth and dependable user journey.`,
     previewType: 'image',
     preview:  '/park.png',
-    liveUrl:  'http://localhost:3000/',
-    repoUrl:  'http://localhost:3000/',
+    liveUrl:  '',
+    repoUrl:  '',
     icon:     '⚙️',
   },
   // Add more projects here
@@ -132,7 +132,7 @@ export const EXPERIENCE = [
     year:     '2022',
     isCurrent: true,
     location: 'Noida',
-    description: 'Full-stack development of customer-facing products and interna tools.',
+    description: 'Full-stack development of customer-facing products and internal tools.',
     projects: [
       {
         name:   'EzSuite',
@@ -158,7 +158,7 @@ export const EXPERIENCE = [
     description: 'Full-stack development for SaaS product.',
     projects: [
       {
-        name:   'Idemtity Management Application',
+        name:   'Identity Management Application',
         tech:   ['Angular', 'Java', 'Springboot', 'Spring-Security', 'JWT', 'Redis'],
         desc:   'An identity management application with streamlined user onboarding, role-based access control, Java Spring Security with JWT authentication, Redis-backed caching, an Angular frontend, and a PostgreSQL database.',
       },

@@ -23,7 +23,9 @@ export default function Logo({ size = 38, className = "", style = {} }) {
     });
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-    renderer.setSize(width, height, false);
+    // Let three.js size the canvas element too: the drawing buffer is width × devicePixelRatio,
+    // so without a CSS size it displays larger than its box and gets clipped on scaled displays.
+    renderer.setSize(width, height);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.8;
