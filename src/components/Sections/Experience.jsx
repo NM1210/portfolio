@@ -93,7 +93,7 @@ export default function Experience() {
                 </div>
 
                 {isOpen && (
-                  <div className="timeline-projects-panel" onClick={e => e.stopPropagation()}>
+                  <div className="timeline-projects-panel">
                     <div className="label" style={{ marginBottom: 10 }}>◈ ASSIGNED PROJECTS</div>
                     <OrgProjects projects={exp.projects} />
                   </div>

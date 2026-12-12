@@ -144,6 +144,11 @@ export const EXPERIENCE = [
         tech:   ['React', 'Java', 'Spring-Boot', 'AWS', 'MQTT'],
         desc:   'Lockdown Experts is a distributed safety and incident-response platform featuring an on-premise building control app and a centralized monitoring dashboard, enabling real-time MQTT-driven coordination with IoT devices, camera-feed processing, authority alerts, and AI-powered threat detection.',
       },
+      {
+        name:   'CFA Institute — Skills Simulations',
+        tech:   ['Java', 'Spring-Boot', 'Microservices', 'LTI', 'GenAI'],
+        desc:   'Interactive skills assessments for CFA Institute, launched from LMSs like Canvas over LTI. I own the Java backend: the central Platform service, which configures each simulation (versions, model answers, rubrics), and the engine services that track every learner interaction. Alongside run an AI grading service that scores attempts against that configuration and an AI chatbot service for in-simulation conversations. The simulations include Python notebooks embedded via Vocareum, financial modeling in embedded Excel workbooks, a PwC case where the learner advises an AI client persona on their investment plan, and two GenAI experiences (Gen-AI and RAIR) where learners prompt an LLM grounded in company documents.',
+      },
     ],
   },
   {

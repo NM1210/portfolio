@@ -709,10 +709,12 @@
 
 .proj-live-box {
   position: relative;
+  display: block;
   width: 100%;
   height: 100%;
   overflow: hidden;
   background: #fff;
+  cursor: pointer;
 }
 
 .proj-live-frame {
@@ -721,6 +723,25 @@
   left: 50%;
   border: none;
   transform-origin: center center;
+  pointer-events: none; /* look-only: see LivePreview */
+}
+
+.proj-live-hint {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 10px;
+  text-align: center;
+  font-family: var(--font-display);
+  letter-spacing: 3px;
+  color: var(--green-bright);
+  background: rgba(0, 0, 0, 0.82);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.proj-live-box:hover .proj-live-hint,
+.proj-live-box:focus-visible .proj-live-hint {
+  opacity: 1;
 }
 
 .proj-preview-nofile {

@@ -4,7 +4,9 @@ import { SectionHeader, TechTag, StatusBadge } from '../UI';
 
 // ── Live preview ──────────────────────────────────────────────
 // The deployed site, rendered at a desktop size and scaled down to fit the panel, so it looks
-// like the real thing rather than a cramped mobile layout. It stays interactive.
+// like the real thing rather than a cramped mobile layout. It's look-only: the browser draws
+// native pop-ups (like a <select>'s menu) at full size, outside the scaled frame, so the frame
+// takes no input and a click opens the real app in a new tab instead.
 const LIVE_WIDTH = 1440;
 const LIVE_HEIGHT = 900;
 
@@ -23,18 +25,28 @@ function LivePreview({ url, title }) {
   }, []);
 
   return (
-    <div ref={boxRef} className="proj-live-box">
+    <a
+      ref={boxRef}
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="proj-live-box"
+      aria-label={`Open the ${title} live demo`}
+    >
       {scale > 0 && (
         <iframe
           src={url}
           title={`Live preview of ${title}`}
           className="proj-live-frame"
           loading="lazy"
+          tabIndex={-1}
+          aria-hidden="true"
           sandbox="allow-scripts allow-same-origin"
           style={{ width: LIVE_WIDTH, height: LIVE_HEIGHT, transform: `translate(-50%, -50%) scale(${scale})` }}
         />
       )}
-    </div>
+      <span className="proj-live-hint">▶ OPEN LIVE DEMO</span>
+    </a>
   );
 }
 
