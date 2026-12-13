@@ -105,17 +105,18 @@ A polished, performance-driven experience that blends algorithms, data structure
     id: 'proj-003',
     codename: 'OPERATION SECURE',
     name:     'SpotOn',
-    tech:     ['JAVA', 'Spring-Boot', 'PostgreSQL', 'React.js'],
+    tech:     ['Java', 'Spring-Boot', 'PostgreSQL', 'Next.js', 'AWS', 'Razorpay'],
     status:   'ACTIVE',
-    classification: 'RESTRICTED',
-    description: `Secure the nearest parking spot in seconds with a platform built for speed, precision, and reliability.
-Discover, reserve, and navigate seamlessly with real-time availability and an intuitive location-based experience.
-List unused spaces effortlessly and turn them into value with complete control and visibility.
-Designed with a scalable architecture and performance-first approach, it delivers a smooth and dependable user journey.`,
+    classification: 'PUBLIC',
+    description: `A peer-to-peer parking marketplace: owners list a spot, drivers find one on a map, book a time window and pay through Razorpay (test mode).
+Double bookings are impossible by construction: a PostgreSQL exclusion constraint rejects any overlapping booking, even under concurrent requests.
+Built end to end: passwordless sign-in, QR and location check-in, overstay charges, web-push reminders, two-way ratings and an admin console for verifying spots.
+Spring Boot 4 on Java 25 with a Next.js PWA, deployed on AWS (Elastic Beanstalk, RDS, S3) behind Cloudflare.
+One command takes it live or down, so hosting costs nothing between demos.`,
     previewType: 'image',
-    preview:  '/park.png',
-    liveUrl:  '',
-    repoUrl:  '',
+    preview:  '/spoton.jpg',
+    liveUrl:  'https://spoton.nikunjmiglani.dev/',
+    repoUrl:  'https://github.com/NM1210/spot-on',
     icon:     '⚙️',
   },
   // Add more projects here
