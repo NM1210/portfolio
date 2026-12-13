@@ -684,6 +684,7 @@
 .proj-preview-media {
   flex: 1;
   min-height: 0;
+  container-type: size;
   background: var(--bg-secondary);
   border: 1px solid var(--border-dim);
   overflow: hidden;
@@ -707,11 +708,14 @@
   display: block;
 }
 
+/* Every preview (live or screenshot) is a 16:10 frame, the shape of a 1440x900 screen, as large as
+   the panel allows: the panel is a size container, so the width can be capped by its height. */
 .proj-live-box {
   position: relative;
   display: block;
-  width: 100%;
-  height: 100%;
+  width: min(100%, 160cqh);
+  aspect-ratio: 16 / 10;
+  height: auto;
   overflow: hidden;
   background: #fff;
   cursor: pointer;
@@ -724,6 +728,15 @@
   border: none;
   transform-origin: center center;
   pointer-events: none; /* look-only: see LivePreview */
+}
+
+/* A screenshot in the live-preview frame (projects too costly to embed live). */
+.proj-live-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
 }
 
 .proj-live-hint {

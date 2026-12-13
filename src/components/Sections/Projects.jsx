@@ -70,6 +70,18 @@ function ProjectPreview({ project }) {
       <div className="proj-preview-media">
         {project.previewType === 'live' && project.liveUrl ? (
           <LivePreview key={project.liveUrl} url={project.liveUrl} title={project.name} />
+        ) : project.previewType === 'image' && project.preview && project.liveUrl ? (
+          // Same frame as a live preview: fills the panel, and a click opens the app.
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="proj-live-box"
+            aria-label={`Open the ${project.name} live demo`}
+          >
+            <img src={project.preview} alt={`Preview of ${project.name}`} className="proj-live-image" />
+            <span className="proj-live-hint">▶ OPEN LIVE DEMO</span>
+          </a>
         ) : project.preview ? (
           project.previewType === 'video' ? (
             <video src={project.preview} controls className="proj-preview-img" />
